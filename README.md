@@ -29,7 +29,7 @@ An interactive, management-ready Excel dashboard built for the **SapphireIQ** bu
 
 ## Workbook Structure
 
-1. **`Executive Dashboard`**
+1. **`Dashboard`**
    - Top-level KPI cards (Total Sales, Total Profit, Total Orders, Profit Margin %, AOV, Return Rate %).
    - Visual summary with 4 charts: Monthly Sales & Profit Trend, Category Sales vs. Profit, Order Status Breakdown, and State-wise Sales.
 2. **`1_Sales_Profit` (Overall Sales & Profit Performance)**
