@@ -1,11 +1,11 @@
 # Sapphire-IQ---Internship---1-st-project---Amazon-India-Dashboard
 # Amazon India Sales & Performance Dashboard (Excel)
 
-An interactive, management-ready Excel dashboard built for the **SapphireIQ** business case study. Designed for non-technical stakeholders (submitted by Manoj to Ravi), it provides a clear overview of sales, profitability, category/product drivers, order fulfillment status, revenue loss, payment channels, and geographic performance across India[cite: 6].
+An interactive, management-ready Excel dashboard built for the **SapphireIQ** business case study. Designed for non-technical stakeholders (submitted by Manoj to Ravi), it provides a clear overview of sales, profitability, category/product drivers, order fulfillment status, revenue loss, payment channels, and geographic performance across India.
 
 ## Project Overview
 
-- **Objective:** Enable leadership to monitor business performance at a glance without requiring technical expertise[cite: 6].
+- **Objective:** Enable leadership to monitor business performance at a glance without requiring technical expertise.
 - **Dataset:** `Amazon Sales Data India.xlsx` (10,000 orders | Jan 1, 2024 – Aug 30, 2026)
 - **Deliverable:** `Amazon_India_Dashboard_SapphireIQ-v2.xlsx`
 - **Tools Used:** Microsoft Excel (Dynamic formulas: `SUM`, `COUNTIF`, `SUMIF`, `COUNTIFS`, `SUMIFS`, embedded charts, and executive styling)
@@ -33,18 +33,18 @@ An interactive, management-ready Excel dashboard built for the **SapphireIQ** bu
    - Top-level KPI cards (Total Sales, Total Profit, Total Orders, Profit Margin %, AOV, Return Rate %).
    - Visual summary with 4 charts: Monthly Sales & Profit Trend, Category Sales vs. Profit, Order Status Breakdown, and State-wise Sales.
 2. **`1_Sales_Profit` (Overall Sales & Profit Performance)**
-   - Summary KPI table and a 32-month **Sales & Profit Trend** table (Jan 2024 – Aug 2026) with a line chart[cite: 7].
+   - Summary KPI table and a 32-month **Sales & Profit Trend** table (Jan 2024 – Aug 2026) with a line chart.
 3. **`2_Category_Product` (Category & Product Performance)**
-   - Breakdown across all 5 categories (*Apparel & Fashion*, *Beauty & Personal Care*, *Electronics & Mobiles*, *Home & Kitchen*, *Pantry & Groceries*) with a clustered column chart[cite: 8].
-   - **Top 10 Products by Sales** ranked dynamically[cite: 8].
+   - Breakdown across all 5 categories (*Apparel & Fashion*, *Beauty & Personal Care*, *Electronics & Mobiles*, *Home & Kitchen*, *Pantry & Groceries*) with a clustered column chart.
+   - **Top 10 Products by Sales** ranked dynamically.
 4. **`3_Order_Status` (Order Status & Revenue Loss)**
-   - Breakdown of Delivered, Shipped, Returned, and Cancelled orders with a doughnut chart[cite: 9].
-   - Key loss indicators (**Return Rate %**, **Cancellation Rate %**, and **Lost Revenue**)[cite: 9].
-   - Category-wise Returns & Cancellations table[cite: 9].
+   - Breakdown of Delivered, Shipped, Returned, and Cancelled orders with a doughnut chart.
+   - Key loss indicators (**Return Rate %**, **Cancellation Rate %**, and **Lost Revenue**).
+   - Category-wise Returns & Cancellations table.
 5. **`4_Payment_Fulfill_Geo` (Payment, Fulfillment & Geographic Performance)**
-   - **Payment Methods:** UPI, Credit/Debit Card, Cash on Delivery (COD), Net Banking, and Amazon Pay Later[cite: 10].
-   - **Fulfillment Channels:** Amazon (FBA), Seller Flex, and Merchant (FBM)[cite: 10].
-   - **State-wise Performance:** Orders, Sales, Profit, Margin %, and % of Total Sales across 10 Indian states with a horizontal bar chart[cite: 10].
+   - **Payment Methods:** UPI, Credit/Debit Card, Cash on Delivery (COD), Net Banking, and Amazon Pay Later.
+   - **Fulfillment Channels:** Amazon (FBA), Seller Flex, and Merchant (FBM).
+   - **State-wise Performance:** Orders, Sales, Profit, Margin %, and % of Total Sales across 10 Indian states with a horizontal bar chart.
 6. **`Raw_Data`**
    - Original 10,000 transaction rows with helper columns (`Year`, `Month_Num`, `Month_Name`, `YearMonth`) powering all live formulas across the workbook.
 
